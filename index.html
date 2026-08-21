@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+    <title>login</title>
+   
+</head>
+<body>
+    <main class="conteiner">
+        <form>
+            <h1>login</h1>
+
+            <div class="input-box">
+                <label class="login-label" for="tipoUsuario">Entrar como:</label>
+                <select id="tipoUsuario" class="nsa-select">
+                    <option value="Fixo">Funcionário Fixo</option>
+                    <option value="Freelancer">Freelancer</option>
+                </select>
+            </div>
+
+            <div class="input-box">
+                <h2>Usuário</h2>
+                <input placeholder="Digite seu usuário" type="text">
+                <i class='bx bx-user'></i>
+            </div> 
+        
+            <div class="input-box">
+                <h2>Senha</h2>
+                <input placeholder="Digite sua senha" type="password">
+                <i class='bx bx-lock-alt'></i>
+            </div>
+            <div class="remember-forgot">
+                <label>
+                    <input type="checkbox">
+                    Lembrar senha
+                </label>
+                <a href="#">Esqueci minha senha</a>
+            </div>
+            
+            <button  class="botao" type="submit">login</button>
+
+            <div class="register">
+                <p>Não tem uma conta? <a href="#">Cadastre-se</a></p>
+            </div>
+
+        </form>
+
+    </main>
+          
+</body>
+</html>
